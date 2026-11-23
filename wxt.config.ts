@@ -14,7 +14,12 @@ export default defineConfig({
     host_permissions: ["http://*/*", "https://*/*"],
     permissions: ["storage", "contextMenus", "activeTab"],
     browser_specific_settings: {
-      gecko: { id: "ivyplus@turtl" },
+      gecko: {
+        id: "ivyplus@turtlwarp",
+        data_collection_permissions: {
+          required: ["none"],
+        },
+      },
     },
   },
   srcDir: "src",
